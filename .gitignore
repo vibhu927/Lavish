@@ -31,7 +31,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files - keep the real ones out, but commit the template
-.env*
 !.env.example
 
 # vercel
@@ -52,3 +51,4 @@ uploads/.write-test.*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+config.bat
